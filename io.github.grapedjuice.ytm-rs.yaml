@@ -25,6 +25,7 @@ finish-args:
   - --talk-name=org.freedesktop.secrets # Store YT account password
   - --own-name=org.mpris.MediaPlayer2.ytm_rs # Media player controls
 
+# TODO: make build work in offline mode
 # Rust options
 build-options:
   build-args:
@@ -45,8 +46,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/grapedjuice/ytm-rs.git
-        # tag: "v0.3.4"
-        commit: d48cc2648e773a9f28867a930f0d952075839a65
+        # tag: "v0.4.2"
+        commit: 03bbe4e4e0f6bbec7437da1817b65141f3fb8105
       - type: file
         path: io.github.grapedjuice.ytm-rs.metainfo.xml
 

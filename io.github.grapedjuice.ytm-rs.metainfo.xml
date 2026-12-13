@@ -207,6 +207,15 @@
   </requires>
 
   <releases>
+    <release date="2026-12-10" version="0.4.2">
+      <url type="details">https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2</url>
+	</release>
+    <release date="2026-12-03" version="0.4.1">
+      <url type="details">https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.1</url>
+	</release>
+    <release date="2026-11-25" version="0.4.0">
+      <url type="details">https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.0</url>
+  	</release>
     <release date="2026-11-18" version="0.3.4">
       <url type="details">https://github.com/grapedjuice/ytm-rs/releases/tag/v0.3.4</url>
     </release>
