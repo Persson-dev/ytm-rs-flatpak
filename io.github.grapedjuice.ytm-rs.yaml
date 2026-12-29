@@ -25,18 +25,19 @@ finish-args:
   - --talk-name=org.freedesktop.secrets # Store YT account password
   - --own-name=org.mpris.MediaPlayer2.ytm_rs # Media player controls
 
-# TODO: make build work in offline mode
 # Rust options
 build-options:
-  build-args:
-    - --share=network
   append-path: /usr/lib/sdk/rust-stable/bin
+  env:
+    CARGO_HOME: /run/build/ytm-rs/cargo
+    CARGO_NET_OFFLINE: 'true'
 
 # Build
 modules:
   - name: ytm-rs
     buildsystem: simple
     build-commands:
+      - cargo fetch --manifest-path Cargo.toml --verbose
       - cargo build --release
       - install -Dm0755 target/release/ytm-rs ${FLATPAK_DEST}/bin/ytm-rs
       - install -Dm0644 assets/icon/icon.png ${FLATPAK_DEST}/share/icons/hicolor/256x256/apps/${FLATPAK_ID}.png
@@ -50,5 +51,6 @@ modules:
         commit: 9edd79e2eb8d21ddca6b1c97feac8d15ef797f75
       - type: file
         path: io.github.grapedjuice.ytm-rs.metainfo.xml
+      - "cargo_sources.json"
 
   - "shared-modules/libayatana-appindicator/libayatana-appindicator-gtk3.json"
