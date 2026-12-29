@@ -1,3 +1,9 @@
 [submodule "shared-modules"]
 	path = shared-modules
 	url = https://github.com/flathub/shared-modules
+[submodule "generator/flatpak-builder-tools"]
+	path = generator/flatpak-builder-tools
+	url = https://github.com/flatpak/flatpak-builder-tools
+[submodule "generator/aeri"]
+	path = generator/aeri
+	url = https://github.com/grapedjuice/aeri

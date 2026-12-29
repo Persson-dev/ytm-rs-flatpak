@@ -2,3 +2,4 @@
 *.flatpak
 repo
 builddir
+.venv
