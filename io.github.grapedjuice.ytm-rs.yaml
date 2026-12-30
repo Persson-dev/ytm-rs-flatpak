@@ -4,11 +4,10 @@ runtime: org.gnome.Platform
 runtime-version: "51"
 sdk: org.gnome.Sdk
 
-# Rust compiler
+command: ytm-rs
+
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
-
-command: ytm-rs
 
 # Permissions
 finish-args:
