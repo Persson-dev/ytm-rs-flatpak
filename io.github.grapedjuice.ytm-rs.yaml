@@ -47,10 +47,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/grapedjuice/ytm-rs.git
-        # tag: "v0.5.1"
-        commit: 9edd79e2eb8d21ddca6b1c97feac8d15ef797f75
+        # tag: "v0.5.2"
+        commit: fefcf5bfb673fc21d9ac8fe77799a9d099ecaa76
       - type: file
         path: io.github.grapedjuice.ytm-rs.metainfo.xml
       - "cargo_sources.json"
-
-  - "shared-modules/libayatana-appindicator/libayatana-appindicator-gtk3.json"
